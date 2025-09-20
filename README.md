@@ -1,4 +1,4 @@
-# ThunderLean: AI-Powered Fitness & Calorie Tracker
+ ThunderLean: AI-Powered Fitness & Calorie Tracker
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/bhavishyaplawat/thunderlean/main/flash.png" alt="ThunderLean Logo" width="150"/>
